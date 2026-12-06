@@ -22,11 +22,11 @@ export const WORK: CaseStudy[] = [
       'Used Lakebase Postgres as both state store and queue, with crash recovery and throttling built in.',
       'Ran parsing as Databricks jobs behind an app, with idempotent callbacks and live status for operators.',
       'Traced every model call for token usage, latency and cost.',
-      'Extended the pattern to more internal tools, added capacity for parallelism, and trimmed start-up and install time per run.',
+      'Extended the pattern to more internal tools, added capacity for parallelism, and trimmed start-up and install time per run, to handle seasonal peaks.',
     ],
     result: [
       'Extraction time went from hours to minutes.',
-      '20+ document types in production, with an org-wide rollout in flight.',
+      '20+ document types in production, with an org-wide rollout to thousands of users in flight.',
       'Load-tested to bursts of 1k+ document submissions and up to 2,500 docs/hr, at lower compute per run.',
       'Built with Databricks Forward Deployed Engineering and written up on the Databricks blog.',
     ],
