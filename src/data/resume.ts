@@ -16,7 +16,7 @@ export const RESUME = {
       org: 'CLA',
       period: 'Sep 2026 – Present',
       points: [
-        'Built an internal AI chat agent platform in under 3 weeks, designed to extend to future use cases.',
+        'Built an internal AI chat agent platform with durable agent orchestration in 12 working days, designed to extend to future use cases.',
         'Scaled the orchestration pattern across more tools and higher parallelism, and cut per-run start-up and install time (Nov–Dec 2026): load-tested to bursts of 1k+ submissions and up to 2,500 docs/hr, with an org-wide rollout in flight.',
         'Secured account-level enablement of the Microsoft 365 MCP server, letting AI assistants work with the firm\'s everyday tools. Framed the problem to welcome a risk discussion; approved in one short meeting.',
         'Drive architecture and decisions for the AI Gateway I built, steering how teams get secure, governed LLM access as it grows.',
