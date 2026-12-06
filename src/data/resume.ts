@@ -17,6 +17,8 @@ export const RESUME = {
       period: 'Sep 2026 – Present',
       points: [
         'Conceived and built an internal AI chat agent platform in under 3 weeks, with durable agentic workflow orchestration, built for speed, scalability, and extensibility to future context-as-a-service use cases.',
+        'Secured account-level enablement of the Microsoft 365 MCP server on Databricks, so AI assistants such as Genie can work with the firm\'s everyday productivity suite instead of living apart from it. Framed the problem to invite an open discussion of risk and got it approved in a single short meeting.',
+        'Evaluated platforms and third-party tools and recommended ways to streamline operations, such as consolidating more metadata into Unity Catalog, including where an additional tool would add complexity without enough return.',
         'Built and published reusable Python packages for Databricks apps, lakehouse, MLflow, and ETL work that teams adopt directly.',
         "Delivered v2 of CLA's centralized CI/CD patterns, migrating the document extraction workflows onto shared versions and reassigning ownership and migrations to the central patterns (Nov 2026).",
       ],
@@ -30,6 +32,7 @@ export const RESUME = {
         'Built the initial batch workflow that accelerated extraction across 200k+ documents (Jun 2026).',
         'Partnered with Databricks on a durable orchestration pattern on Lakebase Postgres for production document extraction, featured in a Databricks blog post.',
         'Repurposed the pattern (extraction) for additional workloads, winning out document processing for 20+ document types by proving cost, durability, and efficiency, with 60+ types planned for production by year-end 2026.',
+        'Extended the orchestration pattern to integrate with other internal tools, added scaling capacity to raise parallelism and end-to-end throughput, and profiled runs to find latency and runtime savings, so each invocation costs less compute at higher volume.',
         'Built an AI Gateway on Azure Databricks with Azure AI Foundry, giving teams secure, role-based LLM access over private networking.',
         'Set Python CI, deployment, and IaC standards across multiple Databricks stacks, with playbooks the team still uses.',
         'Deployed a full-stack Lakebase app in a matter of weeks (Aug 2026), with the backend and frontend as separate service repos, which led to my reusable utils packages.',
