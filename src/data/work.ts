@@ -23,9 +23,12 @@ export const WORK: CaseStudy[] = [
       'Ran parsing as Lakeflow Jobs (document processing plus vision and LLM calls), triggered by a FastAPI app on Databricks Apps.',
       'Made webhook callbacks idempotent, and streamed live status to an operator dashboard with Postgres LISTEN/NOTIFY and Server-Sent Events.',
       'Traced every model call with MLflow for token usage, latency and cost.',
+      'Extended the pattern to integrate with other internal tools, then added scaling capacity to raise parallelism and end-to-end throughput.',
+      'Used the traces to find where runs lost time: compute start-up and redundant package installs and downgrades. Trimmed both so each invocation uses less compute at higher volume.',
     ],
     result: [
       'Extraction time went from hours to minutes.',
+      'Throughput scales out with added capacity, while per-run compute spend goes down rather than up.',
       '24 document types in production, serving hundreds of users, with volume still growing.',
       'Built with Databricks Forward Deployed Engineering and written up on the Databricks blog.',
     ],
