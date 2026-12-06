@@ -79,8 +79,9 @@ export const RESUME = {
     {
       role: 'Parking & Business Systems Professional',
       org: 'Minneapolis Park and Recreation Board',
-      period: '2020 – Jan 2022',
+      period: 'Oct 2020 – Jan 2022',
       points: [
+        'Managed a pay parking program with about $2.6M in annual revenue: contracts, budget, infrastructure, payment card compliance and financial analysis.',
         'Built cross-departmental forecasting models, ETL pipelines and business intelligence solutions that generated $370k+ in annual savings.',
         'Digitized 40+ forms and workflows used by 4+ departments, saving an estimated 1,000+ staff hours a year and making every submission searchable with tracked status.',
         "Launched and scaled the agency's Power BI platform, including developer and executive training.",
@@ -90,7 +91,7 @@ export const RESUME = {
     {
       role: 'Parking Systems Analyst',
       org: 'Minneapolis Park and Recreation Board',
-      period: 'Feb 2015 – 2020',
+      period: 'Feb 2015 – Oct 2020',
       points: [
         'Overhauled the parking payment system, including kiosks and mobile payment, improving operations and customer experience.',
         'Optimized parking rate structures through analysis and forecasting, averaging a $240k increase in recurring annual revenue year over year.',
