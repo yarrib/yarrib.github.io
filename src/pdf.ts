@@ -33,7 +33,7 @@ function render(): Promise<Buffer> {
   return new Promise((resolve, reject) => {
     const doc = new PDFDocument({
       size: 'LETTER',
-      margins: { top: 46, bottom: 46, left: 54, right: 54 },
+      margins: { top: 42, bottom: 40, left: 54, right: 54 },
       pdfVersion: '1.7',
       displayTitle: true,
       info: {
