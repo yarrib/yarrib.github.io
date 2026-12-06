@@ -8,7 +8,7 @@ export const RESUME = {
     linkedin: 'https://www.linkedin.com/in/yarribryn',
   },
   summary:
-    'Solutions architect for data, ML and AI agents on Azure Databricks. I design, deliver and run production systems: a durable agentic document-extraction platform built on Lakebase in partnership with Databricks and featured on its blog, the architecture behind an AI Gateway that gives teams secure, governed LLM access, and the CI/CD, IaC and governance patterns other teams build on. Three Databricks certifications. Guides stakeholders from problem to architecture, delivers reference implementations, proves out performance and scale, and mentors teams to carry the pattern forward, while staying hands-on where it matters.',
+    'Solutions architect for data, ML and AI agents on Azure Databricks. I design, deliver and run production systems: a durable agentic document-extraction platform built on Lakebase in partnership with Databricks and featured on its blog, the architecture behind an AI Gateway that gives teams secure, governed LLM access, and the CI/CD, infrastructure-as-code and governance patterns other teams build on. Three Databricks certifications. Guides stakeholders from problem to architecture, delivers reference implementations, proves out performance and scale, and mentors teams to carry the pattern forward, while staying hands-on where it matters.',
   experience: [
     {
       role: 'Staff Innovation Engineer',
@@ -17,8 +17,8 @@ export const RESUME = {
       points: [
         'Built an internal AI chat agent platform with durable agent orchestration in 12 working days, designed to extend to future use cases.',
         'Extended the orchestration pattern to more internal tools and cut end-to-end latency for seasonal peaks by raising concurrency on existing app and database compute, with no horizontal scaling (Nov–Dec 2026).',
-        'Load-tested to bursts of 1k+ submissions and up to 2,500 docs/hr ahead of an org-wide rollout to thousands of users, and trimmed per-run start-up and install time to lower cost per run.',
-        'Secured account-level enablement of the Microsoft 365 MCP server, letting AI assistants work with the firm\'s everyday tools. Framed the problem to welcome a risk discussion; approved in one short meeting.',
+        'Load-tested to bursts of 1,000+ submissions and up to 2,500 documents an hour ahead of an org-wide rollout to thousands of users, and trimmed per-run start-up and install time to lower cost per run.',
+        'Secured account-level enablement of the Microsoft 365 Model Context Protocol (MCP) server, letting AI assistants work with the firm\'s everyday tools. Framed the problem to welcome a risk discussion; approved in one short meeting.',
         'Drive architecture and decisions for the AI Gateway I built, steering how teams get secure, governed LLM access as it grows.',
         'Evaluated platforms and third-party tools, recommending where to streamline and where an extra tool adds complexity without enough return.',
         'Published reusable Python packages that teams adopt directly.',
@@ -31,13 +31,13 @@ export const RESUME = {
       period: 'Jul 2025 – Sep 2026',
       points: [
         "Led MLOps for the ML platform and mentored 5-6 engineers.",
-        'Led the full-stack batch solution that accelerated extraction across 200k+ documents (Jun 2026).',
+        'Led the full-stack batch solution that accelerated extraction across 200,000+ documents (Jun 2026).',
         'Partnered with Databricks on a durable orchestration pattern for production document extraction, featured in a Databricks blog post.',
         'Extended the pattern to 20+ document types, winning the work by proving cost, durability and efficiency.',
         'Built an AI Gateway giving teams secure, role-based access to LLMs.',
         'Set CI, deployment and infrastructure standards across stacks, with playbooks the team still uses.',
         'Delivered the full-stack batch extractor (app and database) in weeks (Aug 2026), migrating it across workspaces and promoting it through every environment. It seeded the shared packages.',
-        'Sped up data engineering with a new extraction pipeline, and unblocked DS and ML work with interim cross-metastore data sharing.',
+        'Sped up data engineering with a new extraction pipeline, and unblocked data science and machine learning work with interim cross-metastore data sharing.',
       ],
     },
     {
@@ -56,9 +56,9 @@ export const RESUME = {
       org: 'CLA',
       period: 'Sep 2024 – Dec 2024',
       points: [
-        'Top contributor to the R-to-Python rewrite of a scheduling application, leading in PR acceptance and test coverage.',
+        'Top contributor to the R-to-Python rewrite of a scheduling application, leading in pull request acceptance and test coverage.',
         'Improved the scheduling model\'s runtime 20%+.',
-        'Built pipelines to test and deploy legacy DS solutions to Databricks.',
+        'Built pipelines to test and deploy legacy data science solutions to Databricks.',
         'Set up workflows that let R developers onboard smoothly into Python.',
         'Helped define practices and roles for the new MLOps function.',
       ],
@@ -71,7 +71,7 @@ export const RESUME = {
         'Built Wipfli\'s Azure Databricks lakehouse with governance and CI/CD, the foundation for the firm\'s data engineering and AI/ML work.',
         'Led a team that built an AI slide-deck app, saving $1.2M a year in staff time.',
         'Built an AI document review workflow for 800+ documents, saving $50K and contributing to a 15% profit increase.',
-        'Delivered 15+ GenAI prototypes with executives.',
+        'Delivered 15+ generative AI prototypes with executives.',
         'Mentored teams on DevOps, Git, and Databricks practices; represented the firm on a Generative AI industry panel.',
       ],
     },
@@ -80,9 +80,9 @@ export const RESUME = {
       org: 'Minneapolis Park and Recreation Board',
       period: '2015 – 2022',
       points: [
-        'Built cross-departmental forecasting models, ETL pipelines, and BI solutions that generated $370k+ in annual savings.',
+        'Built cross-departmental forecasting models, ETL pipelines, and business intelligence solutions that generated $370k+ in annual savings.',
         "Launched and scaled the agency's Power BI platform, including developer and executive training.",
-        "Led technology RFPs and vendor selection, leading to the creation of the agency's centralized Data Team.",
+        "Led technology requests for proposals and vendor selection, leading to the creation of the agency's centralized Data Team.",
         'Designed and implemented parking systems that improved operations and customer experience, including mobile payment adoption.',
         'Optimized pay parking rate structures through analysis and forecasting, averaging a $240k increase in recurring annual revenue year over year.',
       ],
