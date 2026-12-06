@@ -84,6 +84,7 @@ export const RESUME = {
         'Managed a pay parking program with about $2.6M in annual revenue: contracts, budget, infrastructure, payment card compliance and financial analysis.',
         'Built cross-departmental forecasting models, ETL pipelines and business intelligence solutions that generated $370k+ in annual savings.',
         'Digitized 40+ forms and workflows used by 4+ departments, saving an estimated 1,000+ staff hours a year and making every submission searchable with tracked status.',
+        'Built mapping (GIS) web apps for sharing information with staff and the public.',
         "Launched and scaled the agency's Power BI platform, including developer and executive training.",
         "Led technology requests for proposals and vendor selection, leading to the creation of the agency's centralized Data Team.",
       ],
