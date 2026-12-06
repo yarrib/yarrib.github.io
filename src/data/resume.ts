@@ -77,7 +77,7 @@ export const RESUME = {
       ],
     },
     {
-      role: 'Parking & Business Systems Professional',
+      role: 'Business Systems Professional',
       org: 'Minneapolis Park and Recreation Board',
       period: 'Oct 2020 – Jan 2022',
       points: [
