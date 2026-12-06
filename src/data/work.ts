@@ -26,8 +26,8 @@ export const WORK: CaseStudy[] = [
     ],
     result: [
       'Extraction time went from hours to minutes.',
-      '20+ document types in production, serving hundreds of users, with volume still growing.',
-      'Higher throughput at lower compute per run.',
+      '20+ document types in production, with an org-wide rollout in flight.',
+      'Load-tested to bursts of 1k+ document submissions and up to 2,500 docs/hr, at lower compute per run.',
       'Built with Databricks Forward Deployed Engineering and written up on the Databricks blog.',
     ],
     stack: ['Lakebase Postgres', 'Databricks Apps', 'FastAPI', 'Lakeflow Jobs', 'MLflow Tracing', 'Unity Catalog'],

@@ -8,7 +8,7 @@ export const RESUME = {
     linkedin: 'https://www.linkedin.com/in/yarribryn',
   },
   summary:
-    'Solutions architect for data, ML and AI agents on Azure Databricks. I design, deliver and run production systems: a durable agentic document-extraction platform built on Lakebase in partnership with Databricks and featured on its blog, an AI Gateway giving teams secure, governed LLM access, and the CI/CD, IaC and governance patterns other teams build on. Three Databricks certifications. Guides stakeholders from problem to architecture, delivers reference implementations, proves out performance and scale, and mentors teams to carry the pattern forward, while staying hands-on where it matters.',
+    'Solutions architect for data, ML and AI agents on Azure Databricks. I design, deliver and run production systems: a durable agentic document-extraction platform built on Lakebase in partnership with Databricks and featured on its blog, the architecture behind an AI Gateway that gives teams secure, governed LLM access, and the CI/CD, IaC and governance patterns other teams build on. Three Databricks certifications. Guides stakeholders from problem to architecture, delivers reference implementations, proves out performance and scale, and mentors teams to carry the pattern forward, while staying hands-on where it matters.',
   pdf: '', // e.g. '/resume.pdf' once you drop a PDF in public/
   experience: [
     {
@@ -17,8 +17,9 @@ export const RESUME = {
       period: 'Sep 2026 – Present',
       points: [
         'Built an internal AI chat agent platform in under 3 weeks, designed to extend to future use cases.',
-        'Scaled the orchestration pattern across more tools and higher parallelism, and cut per-run start-up and install time (Nov–Dec 2026): more throughput, less compute per run.',
+        'Scaled the orchestration pattern across more tools and higher parallelism, and cut per-run start-up and install time (Nov–Dec 2026): load-tested to bursts of 1k+ submissions and up to 2,500 docs/hr, with an org-wide rollout in flight.',
         'Secured account-level enablement of the Microsoft 365 MCP server, letting AI assistants work with the firm\'s everyday tools. Framed the problem to welcome a risk discussion; approved in one short meeting.',
+        'Drive architecture and decisions for the AI Gateway I built, steering how teams get secure, governed LLM access as it grows.',
         'Evaluated platforms and third-party tools, recommending where to streamline and where an extra tool adds complexity without enough return.',
         'Published reusable Python packages that teams adopt directly.',
         'Migrated the document extraction project onto the centralized v2 CI/CD patterns, moving it to shared, centrally maintained pipelines (Nov 2026).',
