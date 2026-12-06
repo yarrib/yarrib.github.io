@@ -82,7 +82,7 @@ export const RESUME = {
       period: '2020 – Jan 2022',
       points: [
         'Built cross-departmental forecasting models, ETL pipelines and business intelligence solutions that generated $370k+ in annual savings.',
-        'Digitized 40+ forms and workflows, moving manual processes onto web forms and automated workflows.',
+        'Digitized 40+ forms and workflows used by 4+ departments, saving an estimated 1,000+ staff hours a year and making every submission searchable with tracked status.',
         "Launched and scaled the agency's Power BI platform, including developer and executive training.",
         "Led technology requests for proposals and vendor selection, leading to the creation of the agency's centralized Data Team.",
       ],
