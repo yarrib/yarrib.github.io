@@ -24,7 +24,7 @@ export const WORK: CaseStudy[] = [
       'Made webhook callbacks idempotent, and streamed live status to an operator dashboard with Postgres LISTEN/NOTIFY and Server-Sent Events.',
       'Traced every model call with MLflow for token usage, latency and cost.',
       'Extended the pattern to integrate with other internal tools, then added scaling capacity to raise parallelism and end-to-end throughput.',
-      'Used the traces to find where runs lost time to latency and idle waits, and tightened them so each invocation uses less compute at higher volume.',
+      'Used the traces to find where runs lost time: compute start-up and redundant package installs and downgrades. Trimmed both so each invocation uses less compute at higher volume.',
     ],
     result: [
       'Extraction time went from hours to minutes.',

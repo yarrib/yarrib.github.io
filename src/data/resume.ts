@@ -17,7 +17,7 @@ export const RESUME = {
       period: 'Sep 2026 – Present',
       points: [
         'Conceived and built an internal AI chat agent platform in under 3 weeks, with durable agentic workflow orchestration, built for speed, scalability, and extensibility to future context-as-a-service use cases.',
-        'Extended the orchestration pattern to integrate with other internal tools, added scaling capacity to raise parallelism and end-to-end throughput, and profiled runs to find latency and runtime savings (Nov–Dec 2026), so each invocation costs less compute at higher volume.',
+        'Extended the orchestration pattern to integrate with other internal tools, added scaling capacity to raise parallelism and end-to-end throughput, and cut per-run time lost to compute start-up and redundant package installs (Nov–Dec 2026), so each invocation costs less compute at higher volume.',
         'Secured account-level enablement of the Microsoft 365 MCP server on Databricks, so AI assistants such as Genie can work with the firm\'s everyday productivity suite instead of living apart from it. Framed the problem to invite an open discussion of risk and got it approved in a single short meeting.',
         'Evaluated platforms and third-party tools and recommended ways to streamline operations, such as consolidating more metadata into Unity Catalog, including where an additional tool would add complexity without enough return.',
         'Built and published reusable Python packages for Databricks apps, lakehouse, MLflow, and ETL work that teams adopt directly.',
