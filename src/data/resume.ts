@@ -19,6 +19,7 @@ export const RESUME = {
         'Extended the orchestration pattern to more internal tools and cut end-to-end latency for seasonal peaks by raising concurrency on existing app and database compute, with no horizontal scaling (Nov–Dec 2026).',
         'Load-tested to bursts of 1,000+ submissions and up to 2,500 documents an hour ahead of an org-wide rollout to thousands of users, and trimmed per-run start-up and install time to lower cost per run.',
         'Secured account-level enablement of the Microsoft 365 Model Context Protocol (MCP) server, letting AI assistants work with the firm\'s everyday tools. Framed the problem to welcome a risk discussion; approved in one short meeting.',
+        'Mentor and advise the machine learning team, providing technical oversight on its work.',
         'Drive architecture and decisions for the AI Gateway I built, steering how teams get secure, governed LLM access as it grows.',
         'Evaluated platforms and third-party tools, recommending where to streamline and where an extra tool adds complexity without enough return.',
         'Published reusable Python packages that teams adopt directly.',
@@ -76,15 +77,24 @@ export const RESUME = {
       ],
     },
     {
-      role: 'Parking & Business Systems Professional / Analyst',
+      role: 'Parking & Business Systems Professional',
       org: 'Minneapolis Park and Recreation Board',
-      period: '2015 – 2022',
+      period: '2020 – Jan 2022',
       points: [
-        'Built cross-departmental forecasting models, ETL pipelines, and business intelligence solutions that generated $370k+ in annual savings.',
+        'Built cross-departmental forecasting models, ETL pipelines and business intelligence solutions that generated $370k+ in annual savings.',
         "Launched and scaled the agency's Power BI platform, including developer and executive training.",
         "Led technology requests for proposals and vendor selection, leading to the creation of the agency's centralized Data Team.",
-        'Designed and implemented parking systems that improved operations and customer experience, including mobile payment adoption.',
-        'Optimized pay parking rate structures through analysis and forecasting, averaging a $240k increase in recurring annual revenue year over year.',
+      ],
+    },
+    {
+      role: 'Parking Systems Analyst',
+      org: 'Minneapolis Park and Recreation Board',
+      period: 'Feb 2015 – 2020',
+      points: [
+        'Overhauled the parking payment system, including kiosks and mobile payment, improving operations and customer experience.',
+        'Optimized parking rate structures through analysis and forecasting, averaging a $240k increase in recurring annual revenue year over year.',
+        'Restructured the parking citation adjudication process, saving about 2,600 staff hours a year and raising net revenue $14 per citation.',
+        'Led the analysis that justified a tax exemption worth about $160k a year.',
       ],
     },
     {
