@@ -36,7 +36,7 @@ export const RESUME = {
         'Extended the pattern to 20+ document types, winning the work by proving cost, durability and efficiency.',
         'Built an AI Gateway giving teams secure, role-based access to LLMs.',
         'Set CI, deployment and infrastructure standards across stacks, with playbooks the team still uses.',
-        'Delivered a full-stack app in weeks (Aug 2026) that seeded the shared packages.',
+        'Delivered the full-stack batch extractor (app and database) in weeks (Aug 2026), migrating it across workspaces and promoting it through every environment. It seeded the shared packages.',
         'Sped up data engineering with a new extraction pipeline, and unblocked DS and ML work with interim cross-metastore data sharing.',
       ],
     },
