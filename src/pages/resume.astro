@@ -1,6 +1,10 @@
 ---
 import Base from '../layouts/Base.astro';
+import { SITE } from '../site';
 import { RESUME } from '../data/resume';
+import { PDF_FILE, PDF_SHA, PDF_SHORT_SHA, PDF_DATE, resumePdfSha256 } from '../pdf';
+
+const pdfSha256 = await resumePdfSha256();
 
 const featuredCerts = RESUME.certifications.filter((c) => c.featured);
 const otherCerts = RESUME.certifications.filter((c) => !c.featured);
@@ -11,7 +15,11 @@ const otherCerts = RESUME.certifications.filter((c) => !c.featured);
     {RESUME.contact.location} · <a href={`mailto:${RESUME.contact.email}`}>{RESUME.contact.email}</a> · <a href={RESUME.contact.linkedin}>LinkedIn</a>
   </p>
   <p class="lede">{RESUME.summary}</p>
-  {RESUME.pdf && <p><a href={RESUME.pdf}>Download PDF</a></p>}
+  <p>
+    <a href={`/downloads/${PDF_FILE}`} download>Download PDF</a>
+    <span class="muted"> · built from commit <a href={`${SITE.links.github}/yarrib.github.io/commit/${PDF_SHA}`}>{PDF_SHORT_SHA}</a>, {PDF_DATE.toISOString().slice(0, 10)}</span>
+  </p>
+  <p class="muted" style="font-size:.8rem;margin-top:-.5rem">SHA-256: <code>{pdfSha256}</code></p>
 
   {featuredCerts.length > 0 && (
     <>

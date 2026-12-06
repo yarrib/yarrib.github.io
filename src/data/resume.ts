@@ -9,7 +9,6 @@ export const RESUME = {
   },
   summary:
     'Solutions architect for data, ML and AI agents on Azure Databricks. I design, deliver and run production systems: a durable agentic document-extraction platform built on Lakebase in partnership with Databricks and featured on its blog, an AI Gateway giving teams governed LLM access over private networking, and the CI/CD, IaC and governance patterns other teams build on. Three Databricks certifications. Guides stakeholders from problem to architecture, delivers reference implementations, proves out performance and scale, and mentors teams to carry the pattern forward, while staying hands-on where it matters.',
-  pdf: '', // e.g. '/resume.pdf' once you drop a PDF in public/
   experience: [
     {
       role: 'Staff Innovation Engineer',
