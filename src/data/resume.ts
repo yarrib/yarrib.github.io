@@ -8,7 +8,7 @@ export const RESUME = {
     linkedin: 'https://www.linkedin.com/in/yarribryn',
   },
   summary:
-    'Machine Learning and AI solutions leader with extensive experience building scalable, governed platforms in the Azure and Databricks ecosystem. Skilled at designing reusable patterns, CI/CD frameworks, and governance models that enable enterprise adoption of ML and Generative AI. Bridges strategy and execution: mentoring teams, collaborating with executives, and delivering measurable performance, cost, and productivity gains. Passionate about enabling teams to innovate while ensuring operational excellence.',
+    'Solutions architect for data, ML and AI agents on Azure Databricks. I design, deliver and run production systems: a durable agentic document-extraction platform built on Lakebase in partnership with Databricks and featured on its blog, an AI Gateway giving teams governed LLM access over private networking, and the CI/CD, IaC and governance patterns other teams build on. Three Databricks certifications. Guides stakeholders from problem to architecture, delivers reference implementations, proves out performance and scale, and mentors teams to carry the pattern forward, while staying hands-on where it matters.',
   pdf: '', // e.g. '/resume.pdf' once you drop a PDF in public/
   experience: [
     {
