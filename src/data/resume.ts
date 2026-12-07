@@ -69,7 +69,7 @@ export const RESUME = {
       org: 'Wipfli LLP',
       period: 'Jan 2022 – Sep 2024',
       points: [
-        "Built Wipfli's Azure Databricks lakehouse, the foundation for the firm's data and AI work.",
+        "Built Wipfli's Azure Databricks lakehouse with CI/CD, the foundation for the firm's data and AI work.",
         'Led a team that built an AI slide-deck app, saving $1.2M a year in staff time.',
         'Built an AI document review workflow for 800+ documents, saving $50K and contributing to a 15% profit increase.',
         'Delivered 15+ generative AI prototypes with executives.',
