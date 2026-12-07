@@ -8,7 +8,7 @@ export const RESUME = {
     linkedin: 'https://www.linkedin.com/in/yarribryn',
   },
   summary:
-    'Solutions architect for data, ML and AI agents on Azure Databricks. I design, deliver and run production systems: a durable agentic document-extraction platform built on Lakebase in partnership with Databricks and featured on its blog, the architecture behind an AI Gateway that gives teams secure, governed LLM access, and the CI/CD, infrastructure-as-code and governance patterns other teams build on. Three Databricks certifications. Guides stakeholders from problem to architecture, delivers reference implementations, proves out performance and scale, and mentors teams to carry the pattern forward, while staying hands-on where it matters.',
+    'Staff engineer who designs, delivers and runs production data, ML and AI agent systems on Azure Databricks: a durable agentic document-extraction platform built on Lakebase in partnership with Databricks and featured on its blog, the design behind an AI Gateway that gives teams secure, governed LLM access, and the CI/CD, infrastructure-as-code and governance patterns other teams build on. Three Databricks certifications. Guides stakeholders from problem to solution design, delivers reference implementations, proves out performance and scale, and mentors teams to carry the pattern forward, while staying hands-on where it matters.',
   experience: [
     {
       role: 'Staff Innovation Engineer',
@@ -20,7 +20,7 @@ export const RESUME = {
         'Load-tested to bursts of 1,000+ submissions and up to 2,500 documents an hour ahead of an org-wide rollout to thousands of users, and trimmed per-run start-up and install time to lower cost per run.',
         'Secured account-level enablement of the Microsoft 365 Model Context Protocol (MCP) server, letting AI assistants work with the firm\'s everyday tools. Framed the problem to welcome a risk discussion; approved in one short meeting.',
         'Mentor and advise the machine learning team, providing technical oversight on its work.',
-        'Drive architecture and decisions for the AI Gateway I built, steering how teams get secure, governed LLM access as it grows.',
+        'Guide design decisions for the AI Gateway I built, steering how teams get secure, governed LLM access as it grows.',
         'Evaluated platforms and third-party tools, recommending where to streamline and where an extra tool adds complexity without enough return.',
         'Published reusable Python packages that teams adopt directly.',
         'Migrated the document extraction project onto the centralized v2 CI/CD patterns, moving it to shared, centrally maintained pipelines (Nov 2026).',

@@ -39,8 +39,8 @@ function render(): Promise<Buffer> {
       info: {
         Title: 'Yarri Bryn: Resume',
         Author: 'Yarri Bryn',
-        Subject: 'Resume: solutions architect for data, ML and AI agents on Azure Databricks',
-        Keywords: 'Databricks, Azure, MLOps, ML platform, solutions architect, generative AI, agents, Lakebase',
+        Subject: 'Resume: staff engineer, solution design and delivery for data, ML and AI agents on Azure Databricks',
+        Keywords: 'Databricks, Azure, MLOps, ML platform, solution design, solutions architecture, generative AI, agents, Lakebase',
         Creator: 'yarrib.github.io',
         Producer: 'pdfkit',
         CreationDate: commitDate,
