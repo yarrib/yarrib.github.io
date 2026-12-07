@@ -32,12 +32,11 @@ export const RESUME = {
       period: 'Jul 2025 – Sep 2026',
       points: [
         "Led MLOps for the ML platform and mentored 5-6 engineers.",
-        "Led the full-stack batch solution that sped up extraction across 200,000+ documents (Jun 2026).",
+        "Led the full-stack batch extractor, speeding extraction across 200,000+ documents (Jun 2026), and delivered it across workspaces and every environment in weeks (Aug 2026).",
         "Partnered with Databricks on a durable orchestration pattern for production document extraction, featured on the Databricks blog.",
         "Extended the pattern to 20+ document types by proving cost, durability and efficiency.",
         "Built an AI Gateway giving teams secure, role-based access to LLMs.",
         "Set CI, deployment and infrastructure standards across stacks, with playbooks still in use.",
-        "Delivered the full-stack batch extractor in weeks (Aug 2026), migrating it across workspaces and through every environment.",
         "Unblocked data engineering and data science work with a new extraction pipeline and interim cross-metastore data sharing.",
       ],
     },
