@@ -86,7 +86,7 @@ export const RESUME = {
         'Digitized 40+ forms and workflows used by 4+ departments, saving an estimated 1,000+ staff hours a year and making every submission searchable with tracked status.',
         'Built mapping (GIS) web apps for sharing information with staff and the public.',
         "Launched and scaled the agency's Power BI platform, including developer and executive training.",
-        "Led technology requests for proposals and vendor selection.",
+        "Led technology requests for proposals and vendor selection for parking, payment and service contracts worth up to $2M.",
       ],
     },
     {
