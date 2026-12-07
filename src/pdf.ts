@@ -57,7 +57,13 @@ function render(): Promise<Buffer> {
 
     const W = doc.page.width - doc.page.margins.left - doc.page.margins.right;
 
+    // Start a new page if fewer than `h` points remain, so headings never sit alone at a page bottom.
+    const ensure = (h: number) => {
+      if (doc.y + h > doc.page.height - doc.page.margins.bottom) doc.addPage();
+    };
+
     const heading = (t: string) => {
+      ensure(48);
       doc.moveDown(0.7);
       doc.font('Helvetica-Bold').fontSize(10).fillColor(ACCENT).text(t.toUpperCase(), { characterSpacing: 0.8 });
       const y = doc.y + 1;
@@ -84,6 +90,7 @@ function render(): Promise<Buffer> {
     heading('Experience');
     for (const e of RESUME.experience) {
       doc.moveDown(0.5);
+      ensure(40);
       const y = doc.y;
       doc.font('Helvetica-Bold').fontSize(10).fillColor(INK).text(e.role, { continued: true });
       doc.font('Helvetica').fillColor(MUTED).text(`  ${e.org}`);
@@ -103,6 +110,7 @@ function render(): Promise<Buffer> {
 
     heading('Education');
     for (const e of RESUME.education) {
+      ensure(16);
       const y = doc.y;
       doc.font('Helvetica-Bold').fontSize(9.5).fillColor(INK).text(e.degree, doc.page.margins.left, y, { continued: true });
       doc.font('Helvetica').fillColor(MUTED).text(`  ${e.school}${e.note ? ` (${e.note})` : ''}`);
