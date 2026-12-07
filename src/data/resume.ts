@@ -8,7 +8,7 @@ export const RESUME = {
     linkedin: 'https://www.linkedin.com/in/yarribryn',
   },
   summary:
-    "Staff engineer who designs, delivers and runs production data, ML and AI agent systems on Databricks and Azure. Built a durable document-extraction platform with Databricks, featured on its blog; guides governed AI access through Unity AI Gateway; and set the CI/CD and governance patterns teams build on. Took a document-processing pattern from first proof to 20+ production document types and toward an org-wide rollout, mentoring the engineers who run it.",
+    "Staff engineer who designs, delivers and runs production data, ML and AI agent systems on Databricks. Built a durable document-extraction platform with Databricks, featured on its blog; guides governed AI access through Unity AI Gateway; and set the CI/CD and governance patterns teams build on. Took a document-processing pattern from first proof to 20+ production document types and toward an org-wide rollout, mentoring the engineers who run it.",
   experience: [
     {
       role: 'Staff Innovation Engineer',
@@ -68,7 +68,7 @@ export const RESUME = {
       org: 'Wipfli LLP',
       period: 'Jan 2022 – Sep 2024',
       points: [
-        "Built Wipfli's Azure Databricks lakehouse with CI/CD, the foundation for the firm's data and AI work.",
+        "Built Wipfli's Azure Databricks lakehouse with Terraform and CI/CD, the foundation for the firm's data and AI work.",
         'Led a team that built an AI slide-deck app, saving $1.2M a year in staff time.',
         'Built an AI document review workflow for 800+ documents, saving $50K and contributing to a 15% profit increase.',
         'Delivered 15+ generative AI prototypes with executives.',
