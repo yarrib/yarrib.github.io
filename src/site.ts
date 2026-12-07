@@ -1,6 +1,6 @@
 export const SITE = {
   name: 'Yarri Bryn',
-  description: 'Solutions architect · Azure Databricks, ML platforms and production AI agents.',
+  description: 'Staff engineer · Solution design and delivery for data, ML and AI agents on Azure Databricks.',
   links: {
     github: 'https://github.com/yarrib',
     linkedin: 'https://www.linkedin.com/in/yarribryn',
