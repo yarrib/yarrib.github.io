@@ -27,7 +27,7 @@ export const WORK: CaseStudy[] = [
     ],
     result: [
       'Extraction time went from hours to minutes.',
-      '20+ document types in production, with an org-wide rollout to thousands of users in flight.',
+      '24 document types in production, with an org-wide rollout to thousands of users in flight.',
       'Load-tested to bursts of 1,000+ document submissions and up to 2,500 documents an hour, with lower latency at peak.',
       'Built with Databricks Forward Deployed Engineering and written up on the Databricks blog.',
     ],
@@ -49,7 +49,7 @@ export const WORK: CaseStudy[] = [
       'Kept every component on standard tech so it could move platforms without a rewrite.',
     ],
     result: [
-      'Shipped a working proof of concept, solo, in roughly ten working days.',
+      'Shipped a working proof of concept, solo, in 10 working days.',
       'Gave product and engineering leaders a concrete basis for the build-versus-adopt decision.',
     ],
     stack: ['Databricks Apps', 'Lakebase', 'DBOS', 'React', 'FastAPI', 'Agents'],

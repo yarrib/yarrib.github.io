@@ -8,14 +8,14 @@ export const RESUME = {
     linkedin: 'https://www.linkedin.com/in/yarribryn',
   },
   summary:
-    "Staff engineer who designs, delivers and runs production data, ML and AI agent systems on Databricks. Built a durable document-extraction platform with Databricks, featured on its blog; guides governed AI access through Unity AI Gateway; and set the CI/CD and governance patterns teams build on. Took a document-processing pattern from first proof to 20+ production document types and toward an org-wide rollout, mentoring the engineers who run it.",
+    "Staff engineer who designs, delivers and runs production data, ML and AI agent systems on Databricks. Built a durable document-extraction platform with Databricks, featured on its blog; guides governed AI access through Unity AI Gateway; and set the CI/CD and governance patterns teams build on. Took a document-processing pattern from first proof to 24 production document types and toward an org-wide rollout, mentoring the engineers who run it.",
   experience: [
     {
       role: 'Staff Innovation Engineer',
       org: 'CLA',
       period: 'Sep 2026 – Present',
       points: [
-        "Built an internal AI chat agent platform with durable orchestration in 12 working days.",
+        "Built a working proof-of-concept AI chat agent with durable orchestration, solo, in 10 working days.",
         "Extended the orchestration pattern to more internal tools; cut peak latency by raising concurrency on existing compute and lowered per-run cost by trimming start-up time (Nov–Dec 2026).",
         "Load-tested to 2,500 documents an hour and bursts of 1,000+ submissions, ahead of an org-wide rollout to thousands of users.",
         "Guide how teams use Databricks Unity AI Gateway to govern access to models, agents and tools.",
@@ -34,8 +34,8 @@ export const RESUME = {
         "Led MLOps for the ML platform and mentored 5-6 engineers.",
         "Led the full-stack batch extractor, speeding extraction across 200,000+ documents (Jun 2026), and delivered it across workspaces and every environment in weeks (Aug 2026).",
         "Partnered with Databricks on a durable orchestration pattern for production document extraction, featured on the Databricks blog.",
-        "Extended the pattern to 20+ document types by proving cost, durability and efficiency.",
-        "Built an AI Gateway giving teams secure, role-based access to LLMs.",
+        "Extended the pattern to 24 document types by proving cost, durability and efficiency.",
+        "Stood up Unity AI Gateway for role-based access to LLMs.",
         "Set CI, deployment and infrastructure standards across stacks, with playbooks still in use.",
         "Unblocked data engineering and data science work with a new extraction pipeline and interim cross-metastore data sharing.",
       ],
