@@ -8,7 +8,7 @@ export const RESUME = {
     linkedin: 'https://www.linkedin.com/in/yarribryn',
   },
   summary:
-    "Staff engineer who designs, delivers and runs production data, ML and AI agent systems on Databricks. Built a durable document-extraction platform with Databricks, featured on its blog; guides governed AI access through Unity AI Gateway; and set the CI/CD and governance patterns teams build on. Took a document-processing pattern from first proof to 24 production document types and toward an org-wide rollout, mentoring the engineers who run it.",
+    "Staff engineer who designs, delivers and runs production data, ML and AI agent systems on Databricks. Built a durable document-extraction pattern with Databricks, featured on its blog, and took it from first proof to 24 production document types and toward an org-wide rollout. Guides governed AI access through Unity AI Gateway, sets the CI/CD and governance patterns teams build on, and mentors the engineers who run them.",
   experience: [
     {
       role: 'Staff Innovation Engineer',
