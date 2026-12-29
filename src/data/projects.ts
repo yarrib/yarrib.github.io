@@ -16,9 +16,9 @@ export const PROJECTS: Project[] = [
       'A Rust CLI (formerly dex) that scaffolds data projects (Python packages, Databricks Asset Bundles, AI agent projects) from templates teams can extend with their own tooling, then keeps them in line as those templates change. It includes a durable agent template on DBOS: runs survive crashes and resume without re-calling the model, with human approval steps built in.',
     stack: ['Rust', 'CLI', 'Databricks', 'DBOS', 'Templates'],
     links: [
-      { label: 'Docs', href: 'https://yarrib.github.io/dex' },
-      { label: 'GitHub', href: 'https://github.com/yarrib/dex' },
-      { label: 'v0.7.0', href: 'https://github.com/yarrib/dex/releases/tag/v0.7.0' },
+      { label: 'Docs', href: 'https://yarrib.github.io/espalier' },
+      { label: 'GitHub', href: 'https://github.com/yarrib/espalier' },
+      { label: 'v0.7.0', href: 'https://github.com/yarrib/espalier/releases/tag/v0.7.0' },
     ],
     featured: true,
   },
